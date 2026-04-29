@@ -19,7 +19,7 @@ import java.net.URL;
 import java.time.LocalDateTime;
 import java.util.concurrent.TimeUnit;
 
-/**
+/**docker-compose up --build
  * Core business logic for the URL Shortener service.
  *
  * Key design decisions:
