@@ -1,4 +1,4 @@
-# URL Shortener — Production Backend
+# NanoURL — Production Backend
 
 A production-style URL shortening service built with **Java 17**, **Spring Boot**, **MySQL**, and **Redis**.
 
